@@ -16,7 +16,7 @@ As the structure grows, it ages. Fresh strokes are dark ink. Over ninety seconds
 
 The algorithm was discovered, not invented.
 
-👉 **[Experience it live](https://alienconsumersciences.com/mandra-corners)**
+👉 **[Experience it live](https://alienconsumersciences.com/)**
 
 *Headphones strongly recommended. The 3D version on a large screen is something else entirely.*
 
